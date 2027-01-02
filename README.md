@@ -1,9 +1,9 @@
-# Trading by Yassine
+# Trading Kwestan
 
-Download Trading by Yassine for Windows:
+Download Trading Kwestan for Windows:
 
 https://kwestancompany-web.github.io/
 
 https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/Trading.by.Yassine.zip
 
-تريدنك باي ياسين. TradingByYassine.
+تريدنك كويستان. TradingKwestan.
